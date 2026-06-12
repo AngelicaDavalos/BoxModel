@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 6: Reset Universal</title>
+    <link rel="stylesheet" href="ejemplo6.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Layout con Border-Box Universal</h1>
+    </header>
+    
+    <main class="contenido">
+        <article class="articulo">
+            <h2>Artículo principal</h2>
+            <p>
+                Con el reset universal de border-box, todos los elementos 
+                respetan sus dimensiones declaradas sin cálculos adicionales.
+            </p>
+            <p>
+                Este artículo tiene <code>width: 100%</code> y <code>padding: 20px</code>,
+                pero no se desborda del contenedor porque usamos border-box.
+            </p>
+        </article>
+        
+        <aside class="sidebar">
+            <h3>Sidebar</h3>
+            <p>Contenido lateral con padding que no afecta el ancho total.</p>
+        </aside>
+    </main>
+    
+    <footer class="footer">
+        <p>Footer con padding completo sin desbordes</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    padding: 40px;
+    background-color: #ecf0f1;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+.demo {
+    margin-bottom: 50px;
+}
+
+.demo h2 {
+    color: #34495e;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.nota {
+    color: #7f8c8d;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.caja {
+    background-color: #3498db;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 0.9em;
+}
+
+/* Contenedor visual con fondo para ver márgenes */
+.contenedor-visual {
+    background-color: #fadbd8;
+    padding: 5px;
+    border-radius: 8px;
+    display: inline-flex;
+    gap: 0;
+}
+
+.contenedor-visual .caja {
+    width: 150px;
+}
+
+.margin-cero {
+    margin: 0;
+    background-color: #e74c3c;
+}
+
+.margin-uniforme {
+    margin: 20px;
+    background-color: #27ae60;
+}
+
+.margin-dos {
+    margin: 10px 40px;
+    background-color: #9b59b6;
+}
+
+/* Centrado con auto */
+.contenedor-centrado {
+    background-color: #d5dbdb;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.centrado-auto {
+    width: 200px;
+    margin: 0 auto;
+    background-color: #e67e22;
+}
+
+/* Demostración de margin collapse */
+.contenedor-collapse {
+    background-color: #d5f4e6;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.margin-bottom-30 {
+    margin-bottom: 30px;
+    background-color: #27ae60;
+}
+
+.margin-top-20 {
+    margin-top: 20px;
+    background-color: #1abc9c;
+}
+
+.explicacion {
+    margin-top: 15px;
+    color: #555;
+    background-color: #fff;
+    padding: 10px 15px;
+    border-left: 4px solid #27ae60;
+    border-radius: 0 5px 5px 0;
+}
+
+/* Márgenes negativos */
+.contenedor-negativo {
+    background-color: #f5eef8;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.normal {
+    background-color: #9b59b6;
+    margin-bottom: 0;
+}
+
+.margin-negativo {
+    margin-top: -20px;
+    margin-left: 30px;
+    background-color: #8e44ad;
+    position: relative;
+}

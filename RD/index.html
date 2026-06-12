@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 1: content-box vs border-box</title>
+    <link rel="stylesheet" href="ejemplo1.css">
+</head>
+<body>
+    <h1>Comparación: content-box vs border-box</h1>
+    <p>Ambas cajas tienen <code>width: 300px</code>, <code>padding: 20px</code> y <code>border: 10px</code></p>
+    
+    <div class="contenedor">
+        <div class="caja content-box">
+            <h2>content-box</h2>
+            <p>width: 300px</p>
+            <p>Ancho real: 300 + 40 + 20 = <strong>360px</strong></p>
+        </div>
+        
+        <div class="caja border-box">
+            <h2>border-box</h2>
+            <p>width: 300px</p>
+            <p>Ancho real: <strong>300px</strong></p>
+        </div>
+    </div>
+    
+    <div class="linea-referencia">
+        <span>← 300px →</span>
+    </div>
+</body>
+</html>

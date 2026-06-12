@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 4: Propiedades de Margin</title>
+    <link rel="stylesheet" href="ejemplo4.css">
+</head>
+<body>
+    <h1>Propiedades de Margin</h1>
+    
+    <section class="demo">
+        <h2>Márgenes básicos</h2>
+        <div class="contenedor-visual">
+            <div class="caja margin-cero">margin: 0</div>
+            <div class="caja margin-uniforme">margin: 20px</div>
+            <div class="caja margin-dos">margin: 10px 40px</div>
+        </div>
+    </section>
+    
+    <section class="demo">
+        <h2>margin: auto (centrado horizontal)</h2>
+        <div class="contenedor-centrado">
+            <div class="caja centrado-auto">
+                margin: 0 auto<br>
+                (centrado)
+            </div>
+        </div>
+    </section>
+    
+    <section class="demo">
+        <h2>Margin collapse (colapso de márgenes verticales)</h2>
+        <p class="nota">Cuando dos márgenes verticales se tocan, se colapsan al mayor de los dos.</p>
+        <div class="contenedor-collapse">
+            <div class="caja margin-bottom-30">
+                margin-bottom: 30px
+            </div>
+            <div class="caja margin-top-20">
+                margin-top: 20px
+            </div>
+        </div>
+        <p class="explicacion">
+            ↑ El espacio entre las cajas es <strong>30px</strong> (no 50px), 
+            porque los márgenes colapsan al mayor.
+        </p>
+    </section>
+    
+    <section class="demo">
+        <h2>Márgenes negativos</h2>
+        <div class="contenedor-negativo">
+            <div class="caja normal">Caja normal</div>
+            <div class="caja margin-negativo">margin-top: -20px</div>
+        </div>
+    </section>
+</body>
+</html>

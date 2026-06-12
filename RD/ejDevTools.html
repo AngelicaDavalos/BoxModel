@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 5: Inspección del Box Model</title>
+    <link rel="stylesheet" href="ejemplo5.css">
+</head>
+<body>
+    <h1>Inspecciona el Box Model</h1>
+    <p class="instrucciones">
+        Haz clic derecho en la caja → "Inspeccionar" → pestaña "Computed" o "Calculado"
+        para ver el diagrama del Box Model.
+    </p>
+    
+    <div class="caja-completa">
+        <h2>Caja con todos los componentes</h2>
+        <ul>
+            <li><strong>Content:</strong> 300px × 150px</li>
+            <li><strong>Padding:</strong> 25px (todos los lados)</li>
+            <li><strong>Border:</strong> 8px solid</li>
+            <li><strong>Margin:</strong> 40px (todos los lados)</li>
+        </ul>
+        <p class="calculo">
+            <strong>Con content-box:</strong><br>
+            Ancho total = 300 + 50 + 16 = 366px<br>
+            Alto total = 150 + 50 + 16 = 216px<br>
+            (+ 80px de margin en cada dirección)
+        </p>
+    </div>
+    
+    <div class="caja-border-box">
+        <h2>Misma caja con border-box</h2>
+        <p class="calculo">
+            <strong>Con border-box:</strong><br>
+            Ancho total = 300px (fijo)<br>
+            Alto total = 150px (fijo)<br>
+            El contenido se reduce para acomodar padding y border.
+        </p>
+    </div>
+</body>
+</html>

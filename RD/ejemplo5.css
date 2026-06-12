@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    padding: 40px;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.instrucciones {
+    color: #666;
+    margin-bottom: 30px;
+    background-color: #fff3cd;
+    padding: 15px;
+    border-left: 4px solid #ffc107;
+    border-radius: 0 5px 5px 0;
+}
+
+/* CAJA CON CONTENT-BOX */
+.caja-completa {
+    box-sizing: content-box;
+    width: 300px;
+    height: 150px;
+    padding: 25px;
+    border: 8px solid #2980b9;
+    margin: 40px;
+    background-color: #3498db;
+    color: white;
+    border-radius: 10px;
+}
+
+.caja-completa h2 {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.caja-completa ul {
+    list-style-position: inside;
+    margin-bottom: 15px;
+}
+
+.caja-completa li {
+    margin-bottom: 5px;
+    font-size: 0.9em;
+}
+
+.calculo {
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 0.85em;
+    line-height: 1.5;
+}
+
+/* CAJA CON BORDER-BOX */
+.caja-border-box {
+    box-sizing: border-box;
+    width: 300px;
+    height: 150px;
+    padding: 25px;
+    border: 8px solid #1e8449;
+    margin: 40px;
+    background-color: #27ae60;
+    color: white;
+    border-radius: 10px;
+    overflow: auto;
+}
+
+.caja-border-box h2 {
+    margin-bottom: 10px;
+    font-size: 1em;
+}
+
+.caja-border-box .calculo {
+    font-size: 0.8em;
+}

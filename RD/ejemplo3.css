@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    padding: 40px;
+    background-color: #f8f9fa;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+.seccion {
+    margin-bottom: 40px;
+}
+
+.seccion h2 {
+    color: #34495e;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+    border-bottom: 2px solid #bdc3c7;
+    padding-bottom: 8px;
+}
+
+.fila-estilos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.caja {
+    width: 120px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    font-size: 0.85em;
+    text-align: center;
+    color: #333;
+}
+
+/* ESTILOS DE LÍNEA */
+.solid {
+    border: 4px solid #3498db;
+}
+
+.dashed {
+    border: 4px dashed #e74c3c;
+}
+
+.dotted {
+    border: 4px dotted #27ae60;
+}
+
+.double {
+    border: 6px double #9b59b6;
+}
+
+.groove {
+    border: 6px groove #e67e22;
+}
+
+.ridge {
+    border: 6px ridge #1abc9c;
+}
+
+.inset {
+    border: 6px inset #34495e;
+}
+
+.outset {
+    border: 6px outset #7f8c8d;
+}
+
+/* GROSOR DE BORDE */
+.thin {
+    border: 1px solid #3498db;
+}
+
+.medium {
+    border: 3px solid #3498db;
+}
+
+.thick {
+    border: 6px solid #3498db;
+}
+
+.extra-thick {
+    border: 12px solid #3498db;
+}
+
+/* BORDES INDIVIDUALES */
+.border-top {
+    border-top: 5px solid #e74c3c;
+}
+
+.border-right {
+    border-right: 5px solid #27ae60;
+}
+
+.border-bottom {
+    border-bottom: 5px solid #3498db;
+}
+
+.border-left {
+    border-left: 5px solid #9b59b6;
+}
+
+.border-mixto {
+    border-top: 4px solid #e74c3c;
+    border-right: 4px dashed #27ae60;
+    border-bottom: 4px dotted #3498db;
+    border-left: 4px double #9b59b6;
+    width: 140px;
+}
+
+/* BORDER-RADIUS */
+.radius-small {
+    border: 3px solid #3498db;
+    border-radius: 5px;
+}
+
+.radius-medium {
+    border: 3px solid #3498db;
+    border-radius: 15px;
+}
+
+.radius-large {
+    border: 3px solid #3498db;
+    border-radius: 30px;
+}
+
+.radius-circle {
+    border: 3px solid #3498db;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+}
+
+.radius-pill {
+    border: 3px solid #3498db;
+    border-radius: 40px;
+    width: 140px;
+}
+
+.radius-custom {
+    border: 3px solid #3498db;
+    border-radius: 30px 5px 30px 5px;
+    width: 130px;
+    font-size: 0.75em;
+}

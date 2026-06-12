@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo 2: Propiedades de Padding</title>
+    <link rel="stylesheet" href="ejemplo2.css">
+</head>
+<body>
+    <h1>Propiedades de Padding</h1>
+    
+    <div class="grid">
+        <!-- Sin padding -->
+        <div class="tarjeta sin-padding">
+            <h3>Sin padding</h3>
+            <code>padding: 0</code>
+            <p>El texto toca los bordes directamente.</p>
+        </div>
+        
+        <!-- Padding uniforme -->
+        <div class="tarjeta padding-uniforme">
+            <h3>Padding uniforme</h3>
+            <code>padding: 25px</code>
+            <p>Mismo espacio en los 4 lados.</p>
+        </div>
+        
+        <!-- Padding vertical/horizontal -->
+        <div class="tarjeta padding-dos-valores">
+            <h3>Dos valores</h3>
+            <code>padding: 10px 40px</code>
+            <p>Vertical: 10px | Horizontal: 40px</p>
+        </div>
+        
+        <!-- Padding con 4 valores -->
+        <div class="tarjeta padding-cuatro-valores">
+            <h3>Cuatro valores</h3>
+            <code>padding: 10px 20px 30px 40px</code>
+            <p>Top: 10 | Right: 20 | Bottom: 30 | Left: 40</p>
+        </div>
+        
+        <!-- Padding individual -->
+        <div class="tarjeta padding-individual">
+            <h3>Propiedades individuales</h3>
+            <code>padding-left: 50px</code>
+            <p>Solo el lado izquierdo tiene padding grande.</p>
+        </div>
+        
+        <!-- Padding con porcentaje -->
+        <div class="tarjeta padding-porcentaje">
+            <h3>Padding con %</h3>
+            <code>padding: 5%</code>
+            <p>El padding es relativo al ancho del contenedor padre.</p>
+        </div>
+    </div>
+</body>
+</html>
